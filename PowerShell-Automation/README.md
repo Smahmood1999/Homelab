@@ -112,7 +112,7 @@ and project results.
 - Technical Troubleshooting
 - Log Analysis
 - Technical Documentation
-- ## Project Screenshots
+## Project Screenshots
 
 ### System Health Monitoring
 
@@ -122,7 +122,16 @@ and project results.
 
 ![System Health Screenshot 3](SystemHealth%20Script%20Screenshot.3.png)
 
+## Windows Service Monitoring Screenshots
+
+![Service Monitoring Screenshot 1](ServiceMonitor%20Script%20Screenshot%201.png)
+
+![Service Monitoring Screenshot 2](ServiceMonitor%20Script%20Screenshot%202.png)
+
+![Service Monitoring Screenshot 3](ServiceMonitor%20Script%20Screenshot%203.png)
+
 ## PowerShell Scripts
 
 - [System Health Monitoring Script](SystemHealth.ps1)
+- [Windows Service Monitoring Script](ServiceMonitor.ps1)
 
