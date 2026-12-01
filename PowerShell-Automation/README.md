@@ -60,28 +60,41 @@ and identify potential service availability issues.
 
 ## Project 3: Windows Event Log Monitoring
 
-This lab uses PowerShell to retrieve recent Windows Event Log
-information for troubleshooting. A new repository script has been added;
-its execution and report output still require local verification.
+### Project Objective
 
-### Tasks Performed
+Create a PowerShell script for reviewing recent Windows events that may help with system troubleshooting. This is a **documented homelab script**, not a validated monitoring deployment.
 
-- Retrieved Windows Event Log entries.
-- Collected relevant system event information.
-- Generated event log reports.
-- Follow-up: run the new script locally and verify the CSV report.
+### Script Capabilities (Designed)
 
-### Skills Demonstrated
+- Query the local **System** and **Application** Windows Event Logs using `Get-WinEvent`.
+- Filter events from the last 24 hours at **Critical**, **Error**, and **Warning** levels.
+- Collect event timestamps, log names, providers, event IDs, severity levels, and messages.
+- Display a summary in PowerShell and export matching results to a timestamped CSV file in `C:\ITAutomation\Reports`.
+- Report when no matching events are found and handle other query errors.
 
-- Event Log Monitoring
-- Log Analysis
-- Windows Troubleshooting
-- Automated Reporting
+### Source Code
+
+[View EventLogMonitor.ps1](EventLogMonitor.ps1)
+
+### Testing and Troubleshooting Status
+
+- The PowerShell script has been added to this repository.
+- An error was reported during an earlier attempt to run it; the exact error has not been diagnosed.
+- **Successful execution and CSV output have not been verified for this version.**
+- The original Event Log screenshot is unavailable, so no screenshot or successful test result is claimed here.
+- Testing, troubleshooting, and screenshot evidence can be added later.
+
+### Skills Practiced
+
+- Windows Event Log queries
+- PowerShell scripting and error handling
+- Event filtering and CSV reporting
+- Technical documentation
 
 ## Project Results
 
 System health and service monitoring scripts and screenshots are included.
-An Event Log monitoring script has been added and is awaiting local testing.
+An Event Log monitoring script has been added; an earlier execution error remains unresolved and this version is unverified.
 
 These projects demonstrate how PowerShell can automate
 routine administrative tasks without requiring an
@@ -130,12 +143,6 @@ and project results.
 ![Service Monitoring Screenshot 2](ServiceMonitor%20Script%20Screenshot%202.png)
 
 ![Service Monitoring Screenshot 3](ServiceMonitor%20Script%20Screenshot%203.png)
-
-## Event Log Monitoring
-
-- [View Event Log Monitoring Script](EventLogMonitor.ps1)
-- Run it in Windows PowerShell and check the CSV report in `C:\\ITAutomation\\Reports`.
-- Add screenshots after testing. Remove usernames, machine identifiers, and sensitive log messages before publishing.
 
 ## PowerShell Scripts
 
