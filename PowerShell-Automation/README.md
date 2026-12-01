@@ -112,6 +112,16 @@ and project results.
 - Technical Troubleshooting
 - Log Analysis
 - Technical Documentation
+- ## Project Screenshots
+
+### System Health Monitoring
+
+![System Health Screenshot 1](SystemHealth%20Script.1.png)
+
+![System Health Screenshot 2](SystemHealth%20Script%20Screenshot.2.png)
+
+![System Health Screenshot 3](SystemHealth%20Script%20Screenshot.3.png)
+
 ## PowerShell Scripts
 
 - [System Health Monitoring Script](SystemHealth.ps1)
