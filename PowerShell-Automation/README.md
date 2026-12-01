@@ -60,15 +60,16 @@ and identify potential service availability issues.
 
 ## Project 3: Windows Event Log Monitoring
 
-Developed a PowerShell script to retrieve Windows Event Log
-information for system monitoring and troubleshooting.
+This lab uses PowerShell to retrieve recent Windows Event Log
+information for troubleshooting. A new repository script has been added;
+its execution and report output still require local verification.
 
 ### Tasks Performed
 
 - Retrieved Windows Event Log entries.
 - Collected relevant system event information.
 - Generated event log reports.
-- Verified script execution and report output.
+- Follow-up: run the new script locally and verify the CSV report.
 
 ### Skills Demonstrated
 
@@ -79,9 +80,8 @@ information for system monitoring and troubleshooting.
 
 ## Project Results
 
-Successfully developed and tested PowerShell scripts for
-system health monitoring, Windows service monitoring,
-and event log reporting.
+System health and service monitoring scripts and screenshots are included.
+An Event Log monitoring script has been added and is awaiting local testing.
 
 These projects demonstrate how PowerShell can automate
 routine administrative tasks without requiring an
@@ -112,6 +112,7 @@ and project results.
 - Technical Troubleshooting
 - Log Analysis
 - Technical Documentation
+
 ## Project Screenshots
 
 ### System Health Monitoring
@@ -130,8 +131,15 @@ and project results.
 
 ![Service Monitoring Screenshot 3](ServiceMonitor%20Script%20Screenshot%203.png)
 
+## Event Log Monitoring
+
+- [View Event Log Monitoring Script](EventLogMonitor.ps1)
+- Run it in Windows PowerShell and check the CSV report in `C:\\ITAutomation\\Reports`.
+- Add screenshots after testing. Remove usernames, machine identifiers, and sensitive log messages before publishing.
+
 ## PowerShell Scripts
 
 - [System Health Monitoring Script](SystemHealth.ps1)
 - [Windows Service Monitoring Script](ServiceMonitor.ps1)
+- [Windows Event Log Monitoring Script](EventLogMonitor.ps1)
 
