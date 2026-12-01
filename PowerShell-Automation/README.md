@@ -1,1 +1,115 @@
+# PowerShell Automation Homelab
+
+## Project Overview
+
+This project demonstrates hands-on experience with PowerShell
+scripting and IT automation in a Windows environment.
+
+The objective is to automate routine system administration
+tasks, monitor system resources, identify service issues,
+and collect Windows Event Log information for troubleshooting.
+
+## Technologies Used
+
+- Windows PowerShell
+- Windows 10/11
+- Windows Services
+- Windows Event Viewer
+- CSV Reporting
+- Windows Task Scheduler (Future Enhancement)
+
+## Project 1: System Health Monitoring
+
+Developed a PowerShell script to collect and report system
+health information.
+
+### Tasks Performed
+
+- Collected computer name and timestamps.
+- Monitored CPU utilization.
+- Collected total and available RAM.
+- Monitored available disk space.
+- Exported system health information to CSV reports.
+
+### Skills Demonstrated
+
+- System Resource Monitoring
+- PowerShell Scripting
+- Automated Reporting
+- Windows Administration
+
+## Project 2: Windows Service Monitoring
+
+Developed a PowerShell script to monitor Windows services
+and identify potential service availability issues.
+
+### Tasks Performed
+
+- Retrieved Windows service status.
+- Identified stopped or unavailable services.
+- Tested service monitoring functionality.
+- Generated service monitoring reports.
+- Verified script output.
+
+### Skills Demonstrated
+
+- Windows Service Administration
+- Service Monitoring
+- Technical Troubleshooting
+- PowerShell Automation
+
+## Project 3: Windows Event Log Monitoring
+
+Developed a PowerShell script to retrieve Windows Event Log
+information for system monitoring and troubleshooting.
+
+### Tasks Performed
+
+- Retrieved Windows Event Log entries.
+- Collected relevant system event information.
+- Generated event log reports.
+- Verified script execution and report output.
+
+### Skills Demonstrated
+
+- Event Log Monitoring
+- Log Analysis
+- Windows Troubleshooting
+- Automated Reporting
+
+## Project Results
+
+Successfully developed and tested PowerShell scripts for
+system health monitoring, Windows service monitoring,
+and event log reporting.
+
+These projects demonstrate how PowerShell can automate
+routine administrative tasks without requiring an
+Active Directory domain environment.
+
+## Project Documentation
+
+Screenshots and PowerShell scripts are included in this
+repository to demonstrate configuration, execution,
+and project results.
+
+## Future Improvements
+
+- Automate script execution using Task Scheduler.
+- Implement email notifications for service failures.
+- Configure resource utilization thresholds.
+- Implement centralized reporting.
+- Add error handling and logging.
+- Expand monitoring to multiple Windows computers.
+
+## Skills Developed
+
+- PowerShell Scripting
+- IT Automation
+- Systems Administration
+- Windows Administration
+- Infrastructure Monitoring
+- Technical Troubleshooting
+- Log Analysis
+- Technical Documentation
 
