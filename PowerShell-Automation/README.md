@@ -112,4 +112,7 @@ and project results.
 - Technical Troubleshooting
 - Log Analysis
 - Technical Documentation
+## PowerShell Scripts
+
+- [System Health Monitoring Script](SystemHealth.ps1)
 
