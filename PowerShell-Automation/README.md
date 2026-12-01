@@ -112,17 +112,4 @@ and project results.
 - Technical Troubleshooting
 - Log Analysis
 - Technical Documentation
-## Project Screenshots
-
-### System Health Monitoring
-
-![System Health Monitoring](System-Health-Monitoring/SystemHealth-Screenshot1.png)
-
-### Service Monitoring
-
-![Service Monitoring](Service-Monitoring/ServiceMonitor-Screenshot1.png)
-
-### Event Log Monitoring
-
-![Event Log Monitoring](Event-Log-Monitoring/EventLog-Screenshot.png)
 
